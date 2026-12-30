@@ -95,3 +95,16 @@ function setupGallery() {
     if (small.matches) go(enlarged);
   };
 }
+
+const phoneReveal = document.querySelector("#phone-reveal");
+if (phoneReveal) {
+  phoneReveal.addEventListener("click", () => {
+    const parts = ["925", "330", "0646"];
+    const link = document.createElement("a");
+    link.href = "tel:+1" + parts.join("");
+    link.textContent = `(${parts[0]}) ${parts[1]}-${parts[2]}`;
+    document.querySelector("#phone-number").replaceChildren(link);
+    phoneReveal.remove();
+    link.focus();
+  });
+}

@@ -70,24 +70,24 @@
         </div>
       </section>
       <article class="shell policy">
-        <p class="notice">
-          <strong>Draft for review.</strong> This policy is not yet final. The
-          operator, complete data practices, service providers, retention
-          periods, and children’s privacy details must be confirmed before it is
-          used for App Store submission.
-        </p>
+        <p class="small">Effective December 29, 2026</p>
         <nav class="policy-nav" aria-label="Privacy policy contents">
           <a href="#information">Information we use</a
           ><a href="#sharing">Sharing &amp; providers</a
           ><a href="#retention">Retention &amp; deletion</a
           ><a href="#contact">Contact</a>
         </nav>
+        <p>Monster Truck Blast is operated by Kintech (“we,” “us,” and “our”).
+          The game is intended for children approximately ages 4–12.</p>
         <h2 id="information">Information we use</h2>
         <p>
           Monster Truck Blast stores saved game data and custom levels on your
           device. Community features use an internet connection and may use
           information from your Game Center sign-in to identify your community
-          account. Apple’s handling of Game Center information is governed by
+          account. Game Center provides a team-scoped player identifier and a
+          verification proof. We use our own generated nicknames rather than
+          displaying a player’s Game Center name. Apple’s handling of Game
+          Center information is governed by
           <a href="https://www.apple.com/legal/privacy/"
             >Apple’s privacy policy</a
           >.
@@ -99,6 +99,8 @@
           information; scores and votes; and reports or blocks. Nicknames are
           selected from combinations provided by the game. Service and security information, including
           IP addresses, may be processed to operate the service and limit abuse.
+          When you contact support, we receive your email address and the
+          information you choose to include in your message.
         </p>
         <h2>How information is used</h2>
         <p>
@@ -106,14 +108,18 @@
           show submitted levels, operate scores and votes, enforce remix
           permissions, review content and reports, honor blocks and deletion
           requests, prevent abuse, and maintain the service. Online play starts
-          may be counted for a level.
+          may be counted for a level. We use the Game Center identifier to
+          verify and connect a player’s community account, protect the service,
+          and honor account requests. We do not display that identifier to
+          other players or use it to send marketing messages.
         </p>
         <h2 id="sharing">Community content and service providers</h2>
         <p>
           Submitted levels are reviewed. If approved, the level and associated
           public information, such as its name, description, preview and creator
           attribution, may be shown to other players, who can download and play
-          it. Players can edit private copies; public remixes depend on the
+          it. Global leaderboard scores are displayed with the player’s generated
+          nickname. Players can edit private copies; public remixes depend on the
           creator’s permission. Please do not include personal information, such as
           real names, contact details or precise locations, in a level, its name
           or its description. We reject submissions containing personal information.
@@ -125,7 +131,9 @@
           Cloudflare for domain services; those services receive information
           needed to deliver and secure requests. Apple provides Game Center.
           These providers process information as necessary to provide their
-          services.
+          services. Support email is forwarded to a Gmail inbox operated by
+          Google. Slack notifications contain general review or service-alert
+          information; the submitted level is reviewed in the game.
         </p>
         <p>
           When a submission is rejected, we remove its submitted name,
@@ -163,8 +171,10 @@
           are removed one year after they are dismissed; reports still open are
           removed one year after submission. Completed deletion receipts are
           set to expire after 30 days. Service providers may take additional
-          time to complete deletion. Retention of support email and other
-          provider records is still being reviewed for the final policy.
+          time to complete deletion. We manually delete resolved support
+          conversations from Gmail within one year after the request is
+          resolved. Google and other providers may retain backup or security
+          records under their own practices.
         </p>
         <p>
           To request deletion in the game, open
@@ -177,24 +187,34 @@
           complete until backups are purged.
         </p>
         <p>
-          For help with access or deletion, contact us at the address below. We
-          may need information sufficient to identify and verify the request. Do
-          not email passwords or Game Center credentials.
+          Parents and guardians may contact us to request a review or deletion
+          of their child’s information, or to request that we stop collecting or
+          using it. We may need to verify the request and locate the child’s
+          community account before responding. If a parent does not have the
+          child’s device, contact us for help. Do not email passwords or Game
+          Center credentials.
         </p>
         <h2>Children and families</h2>
         <p>
-          Parents and guardians with questions about a child’s information or a
-          deletion request can contact us. The game’s intended age range and
-          applicable children’s privacy practices must be confirmed before this
-          policy is finalized.
+          Monster Truck Blast is designed for families and children, including
+          children under 13. Parents and guardians can contact us with questions
+          or requests about their child’s information using the details below.
+          We review community submissions before publishing them and ask
+          players not to include personal information.
         </p>
         <h2>Changes to this policy</h2>
         <p>
-          We may update this page as the game and its services change. The final
-          policy will include an effective date.
+          We may update this policy as the game and our practices change. We
+          will post the updated policy on this page with its effective date.
         </p>
         <h2 id="contact">Contact</h2>
         <p>
+          Kintech<br />
+          <button class="phone-reveal" id="phone-reveal" type="button"
+            aria-controls="phone-number">Show phone number</button>
+          <span id="phone-number" aria-live="polite"></span>
+          <noscript><style>#phone-reveal { display: none; }</style>
+            Phone: nine two five, three three zero, zero six four six.</noscript><br />
           For privacy questions, requests, or help, email
           <a href="mailto:support@monstertruckblast.com"
             >support@monstertruckblast.com</a

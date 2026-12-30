@@ -566,6 +566,11 @@ footer {
   border-left: 4px solid var(--yellow);
   color: #fff2c9;
 }
+.policy .phone-reveal {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .policy-nav {
   display: flex;
   flex-wrap: wrap;
